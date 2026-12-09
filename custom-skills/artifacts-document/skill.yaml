@@ -1,0 +1,5 @@
+name: "artifacts-document"
+title: "Word Document Artifacts"
+description: "Create, read, edit, or manipulate Word documents (.docx) and Word templates (.dotx)."
+category: "Creation"
+include_in_prompt: true

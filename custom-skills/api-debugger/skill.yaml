@@ -1,0 +1,5 @@
+name: "api-debugger"
+title: "API Debugger"
+description: "Diagnose a failing API call from the request and the error: an ordered checklist from most to least likely cause."
+category: "Development"
+include_in_prompt: true

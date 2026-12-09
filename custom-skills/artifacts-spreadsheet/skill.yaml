@@ -1,0 +1,5 @@
+name: "artifacts-spreadsheet"
+title: "Spreadsheet Artifacts"
+description: "Create, read, edit, fix, or clean spreadsheet files (.xlsx, .xlsm, .csv, .tsv)."
+category: "Creation"
+include_in_prompt: true

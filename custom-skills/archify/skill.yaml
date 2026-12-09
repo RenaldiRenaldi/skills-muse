@@ -1,0 +1,5 @@
+name: "archify"
+title: "Archify"
+description: "Create validated architecture, workflow, sequence, data-flow, lifecycle, ERD, class, tree, timeline, and waterfall diagrams as explorable standalone HTML, and one-page Explainer pages, from requirements, Mermaid, or repository evidence."
+category: "Work and knowledge"
+include_in_prompt: true

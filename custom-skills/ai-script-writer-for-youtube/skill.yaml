@@ -1,0 +1,5 @@
+name: "ai-script-writer-for-youtube"
+title: "AI Script Writer for YouTube"
+description: "Transform any video topic into a complete, ready-to-film YouTube script with hooks, retention loops, and visual cues."
+category: "Creation"
+include_in_prompt: true

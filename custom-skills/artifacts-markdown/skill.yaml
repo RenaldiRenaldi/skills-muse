@@ -1,0 +1,5 @@
+name: "artifacts-markdown"
+title: "Markdown Artifacts"
+description: "Build or revise a plain markdown file (md) deliverable such as notes, a README, meeting minutes, or documentation."
+category: "Creation"
+include_in_prompt: true

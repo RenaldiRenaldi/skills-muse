@@ -1,0 +1,5 @@
+name: "artifacts-testing"
+title: "Artifact Testing"
+description: "Verify an artifact before delivering it - file deliverables (pdf, pptx, docx, xlsx, csv) and web artifacts alike."
+category: "Creation"
+include_in_prompt: true

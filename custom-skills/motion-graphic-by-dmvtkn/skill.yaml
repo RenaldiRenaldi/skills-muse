@@ -1,0 +1,5 @@
+name: "motion-graphic-by-dmvtkn"
+title: "Motion Graphic"
+description: "Buat video explainer motion graphic portrait 9:16 (1080x1920) sampai jadi MP4 (H.264 + AAC, 30 fps) dari sebuah topik, maksimal 60 detik, setiap kali user minta video motion graphic, video explainer animasi, kinetic typography, video perbandingan (comparison), angka count-up, kartu flip (flip card), impact shake, pictogram, line chart, atau video penjelasan singkat."
+category: "Media"
+include_in_prompt: true

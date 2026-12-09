@@ -1,0 +1,5 @@
+name: "skill-creator"
+title: "Skill Creator"
+description: "Create or update a workspace skill: its description, structure, instructions, and supporting files."
+category: "Learning and customization"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "simplify-codebase"
+title: "Simplify Codebase"
+description: "Simplification audit or authorized codebase simplification to remove accidental complexity, with evidence-backed deletion or consolidation of dead code, duplicate state, redundant APIs or layers, ownerless abstractions, and over-engineering."
+category: "Work and knowledge"
+include_in_prompt: true

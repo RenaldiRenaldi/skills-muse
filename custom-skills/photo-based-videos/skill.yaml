@@ -1,0 +1,5 @@
+name: "photo-based-videos"
+title: "Photo-Based Videos"
+description: "Make a short video from a supplied photo while keeping the person's face, hijab and clothing unchanged."
+category: "Creation"
+include_in_prompt: true

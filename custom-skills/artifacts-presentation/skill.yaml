@@ -1,0 +1,5 @@
+name: "artifacts-presentation"
+title: "Presentation Artifacts"
+description: "Build or revise a slide deck (pptx by default; pdf or html on request)."
+category: "Creation"
+include_in_prompt: true
